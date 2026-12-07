@@ -1,0 +1,26 @@
+# 构建输出
+/build/
+/build-static/
+/release/
+/verify/
+
+# 运行时生成的文件（存档配置、备份数据）
+*.cfg
+/backup/
+/SaveManager.cfg
+
+# 工具日志
+/aqtinstall.log
+
+# 由 CMake configure_file 生成的资源文件
+/app.rc
+
+# 原始图标素材压缩包（app.ico 已包含处理后的图标）
+/未命名的设计 (1)-ico.zip
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
